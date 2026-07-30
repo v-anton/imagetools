@@ -1,5 +1,11 @@
 # Change Log
 
+## 10.0.1
+
+### Patch Changes
+
+- 8b44393: chore: upgrade to sharp 0.35.3"
+
 ## 10.0.0
 
 ### Major Changes

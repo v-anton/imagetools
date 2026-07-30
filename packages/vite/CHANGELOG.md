@@ -1,5 +1,19 @@
 # Change Log
 
+## 11.0.0
+
+### Major Changes
+
+- efe000b: breaking: require vite 8
+
+### Patch Changes
+
+- febf95d: fix: keep the `format` directive's value when restoring images from the build cache, so emitted asset
+  filenames no longer flip between `.jpg` and `.jpeg`
+- 8b44393: chore: upgrade to sharp 0.35.3"
+- Updated dependencies [8b44393]
+  - imagetools-core@10.0.1
+
 ## 10.0.1
 
 ### Patch Changes
